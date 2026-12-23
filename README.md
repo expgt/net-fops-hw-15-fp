@@ -91,7 +91,7 @@
 
 - Docker и Docker Compose установлены через cloud-init
 - Dockerfile включает мультисборку и сохранение образа в Container Registry
-- приложения доступны по ip-адресу машины
+- приложение доступно по ip-адресу машины
 
 ![7](https://github.com/expgt/net-fops-hw-15-fp/blob/main/15_fp_7.png)
 
