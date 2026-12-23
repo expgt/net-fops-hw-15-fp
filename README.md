@@ -43,14 +43,17 @@
 1. Создана Virtual Private Cloud (VPC).
 2. Создана подсеть.
 3. Создана виртуальная машина (VM):
+
+![1_1](https://github.com/expgt/net-fops-hw-15-fp/blob/main/15_fp_1_1.png)
+
 - Настроены группы безопасности (порты 22, 80, 443)
 - Данные группы безопасности привязаны к VM
 4. Описано создание БД MySQL в Yandex Cloud.
 5. Описано создание Container Registry.
 
-![1_1](https://github.com/expgt/net-fops-hw-15-fp/blob/main/15_fp_1_1.png)
-
 ![1_2](https://github.com/expgt/net-fops-hw-15-fp/blob/main/15_fp_1_2.png)
+
+![1_3](https://github.com/expgt/net-fops-hw-15-fp/blob/main/15_fp_1_3.png)
 
 **Задание 2.**
 
