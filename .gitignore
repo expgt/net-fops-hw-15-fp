@@ -1,0 +1,29 @@
+# Local .terraform directories and files
+**/.terraform/*
+.terraform*
+.terraform/
+
+!.terraformrc
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+terraform.tfvars
+*.tfvars
+
+.env
+.env.*
+*.env
+venv/
+.venv/
+env/
+ENV/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.docker/
+*authorized_key*.json
